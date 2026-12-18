@@ -57,3 +57,9 @@ services:
 
   uptime-kuma:
     image: louislam/uptime-kuma:2.5.12
+
+  grimmory:
+    image: grimmory/grimmory:v3.6.0
+
+  mariadb:
+    image: lscr.io/linuxserver/mariadb:11.4.5
