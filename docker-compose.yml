@@ -62,4 +62,4 @@ services:
     image: grimmory/grimmory:v3.6.0
 
   mariadb:
-    image: lscr.io/linuxserver/mariadb:11.4.5
+    image: lscr.io/linuxserver/mariadb:11.8.10
